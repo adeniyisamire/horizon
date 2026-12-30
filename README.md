@@ -2,7 +2,7 @@
 
 A free 3D plane game for phones and computers. Don't let the sun set.
 
-**[Play it here](https://adeniyisamire.github.io/horizon/)**
+**[Play it here](https://adeniyisamire.github.io/horizon/)** or [on itch.io](https://kingsamade.itch.io/sunshard-horizon), where I’m KingSamAde.
 
 ![Sunshard Horizon](thumb.jpg)
 
